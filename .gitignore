@@ -1,0 +1,26 @@
+# Godot generated cache / local export credentials
+.godot/
+.import/
+export_credentials.cfg
+*.tmp
+*.log
+
+# Build output and local-only files
+build/
+Promo/
+test_*.png
+test_*.png.import
+Play.cmd
+Edit.cmd
+README_LOCAL.md
+*.apk
+*.aab
+*.exe
+*.pck
+*.keystore
+*.jks
+.env
+.env.*
+*.zip
+.DS_Store
+Thumbs.db
